@@ -1,0 +1,1 @@
+Wat is er in deze sprint als feedback gegeven door Funda?
