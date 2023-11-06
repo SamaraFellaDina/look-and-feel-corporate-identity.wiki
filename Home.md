@@ -6,11 +6,6 @@ De opdracht die Funda aan ons team heeft gegeven is om hun bewaarde huizen-pagin
 
 Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. Het doel is dus om een meer collaboratief ontwerp te creëren, waarbij gebruikers asynchroon bewaarde huizen kunnen delen met anderen. Dit nieuwe ontwerp zal het delen en samenwerken tussen gebruikers verbeteren.
 
-- Samenvatting deeltaken
-
-
-***
-
 
 ## Navigeer door deze wiki heen. 
 * [📖Analyseren](https://github.com/SamaraFellaDina/look-and-feel-corporate-identity/wiki/%F0%9F%93%96Analyseren)
