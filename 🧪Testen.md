@@ -1,1 +1,3 @@
-ada
+Het testen is een voortdurend proces dat door de hele levenscyclus loopt. Het omvat het controleren of elk onderdeel correct functioneert, of het nu gaat om individuele modules, geïntegreerde componenten of het volledige product. Hierbij worden bugs opgespoord en opgelost. Deze benadering richt zich op de belangrijkste activiteiten die in elke fase van de ontwikkelingscyclus plaatsvinden. Het is belangrijk op te merken dat deze stappen elkaar overlappen en iteratief kunnen zijn. Bijvoorbeeld, tijdens de testfase kunnen er problemen aan het licht komen die vereisen dat het ontwerp wordt herzien en de bouwfase opnieuw wordt bekeken. Dit iteratieve proces helpt om een meer kwalitatieve en robuuste oplossing te bereiken. *
+
+Aka: iteratief proces
