@@ -1,1 +1,3 @@
-Nadat verschillende delen van de software zijn gebouwd, moeten ze worden samengevoegd tot een geheel. Integratie omvat het samenvoegen van verschillende componenten of modules tot een samenhangend geheel en het waarborgen van interoperabiliteit. *
+Nadat verschillende delen van de software zijn gebouwd, moeten ze worden samengevoegd tot een geheel. Integratie omvat het samenvoegen van verschillende componenten of modules tot een samenhangend geheel en het waarborgen van interoperabiliteit. 
+
+Hier worden alle verschillende elementen samengevoegd tot een werkend geheel. Dit kan inhouden dat verschillende onderdelen, zoals ontworpen componenten, sjablonen en interactieve elementen, worden samengebracht om een consistente gebruikerservaring te bieden.*
