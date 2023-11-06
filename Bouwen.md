@@ -1,7 +1,6 @@
 ## Code conventies
-- Gebruik geen tot zo min mogelijk hoofdletters!
+Binnen deze sprint hebben wij weer gebruik gemaakt van code conventies. De conventies van de vorige sprints zijn weer gebruikt, maar er zijn ook conventies aan toegevoegd. 
 
-Nadat we allerlei voorbeelden en regels hadden opgezocht die ons geschikt leken voor onze eigen conventie, hebben wij uiteindelijk de volgende regels meegenomen in onze eigen code. 
 1. Elementen moeten op een juiste manier worden afgesloten. Hieronder een voorbeeld waaruit blijkt wat goed en niet goed is. Zorg ervoor dat je dus bijvoorbeeld geen onnodige spaties toevoegt binnen je code.
 
     
@@ -47,6 +46,8 @@ onjuist
     ```
 
 5. Verder is het belangrijk dat alle id's en classes logische namen krijgen. Het zou dan betekenen dat je dus moet specificeren per onderdeel, zodat alles logisch onder elkaar kan staan.
+
+6. Gebruik geen tot zo min mogelijk hoofdletters!
 
 
 ## Conventies voor in de wiki
