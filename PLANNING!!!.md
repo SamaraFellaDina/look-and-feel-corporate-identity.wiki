@@ -9,8 +9,20 @@ Stappenplan:
 6. Huisstijl
 
 Taken:
-- Analyseren; 
-- Ontwerpen;
-- Bouwen;
-- Integreren;
-- Testen;
+
+Analyseren --> Dit is voor ons alles om te bespreken wat er van ons verwacht wordt in deze nieuwe sprint!!
+Ontwerpen; 
+- Schetsen maken (allemaal)
+- Design/ontwerp maken van databases (convergeren; dus samen kiezen) in figma (UI)
+- Wireframes
+- Gebruikerservaring (UX)
+Bouwen;
+- Alles doen vanuit de code conventies
+- Alles omzetten in code: verdelen wie wat doet!!
+Integreren;
+- Mergen
+- Alles in wiki zetten en zorgen dat alles in lijn is met elkaar
+Testen;
+- Kijken of alles goed is, dus bijvoorbeeld media query en responsiveness
+- Toegankelijkheid testen met lighthouse en handmatige testen!
+- Verdere feedback verwerken en dingen testen
