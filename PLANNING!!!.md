@@ -8,21 +8,31 @@ Stappenplan:
 5. Toegankelijkheid!!
 6. Huisstijl
 
-Taken:
+**Taken:**
 
-Analyseren --> Dit is voor ons alles om te bespreken wat er van ons verwacht wordt in deze nieuwe sprint!!
-Ontwerpen; 
+_Analyseren:_
+
+Dit is voor ons alles om te bespreken wat er van ons verwacht wordt in deze nieuwe sprint!!
+
+_Ontwerpen:_
+
 - Schetsen maken (allemaal)
 - Design/ontwerp maken van databases (convergeren; dus samen kiezen) in figma (UI)
 - Wireframes
 - Gebruikerservaring (UX)
-Bouwen;
+
+_Bouwen:_
+
 - Alles doen vanuit de code conventies
 - Alles omzetten in code: verdelen wie wat doet!!
-Integreren;
+
+_Integreren:_
+
 - Mergen
 - Alles in wiki zetten en zorgen dat alles in lijn is met elkaar
-Testen;
+
+_Testen:_
+
 - Kijken of alles goed is, dus bijvoorbeeld media query en responsiveness
 - Toegankelijkheid testen met lighthouse en handmatige testen!
 - Verdere feedback verwerken en dingen testen
