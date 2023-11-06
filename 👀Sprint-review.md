@@ -18,22 +18,8 @@ Algemeen geschreven stukje door iedereen *
 
 ## Wat is onze persoonlijke ervaring van de sprint review? Wat haal je eruit voor jezelf (misschien feedback naar jezelf toe)?
 
-<details>
-<summary>Sascha</summary>
-</details>
-
-<details>
-<summary>Samara</summary>
-</details>
-
-<details>
-<summary>Riley</summary>
-</details>
-
-<details>
-<summary>Nadira</summary>
-</details>
-
-<details>
-<summary>Jasper</summary>
-</details>
+### Sascha
+### Nadira
+### Jasper
+### Riley
+### Sammy
