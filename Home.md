@@ -13,6 +13,4 @@ Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. 
 
 
 ## Navigeer door deze wiki heen. 
-[
-[
-[
+[]()
