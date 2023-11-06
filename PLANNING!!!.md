@@ -8,3 +8,9 @@ Stappenplan:
 5. Toegankelijkheid!!
 6. Huisstijl
 
+Taken:
+- Analyseren; 
+- Ontwerpen;
+- Bouwen;
+- Integreren;
+- Testen;
