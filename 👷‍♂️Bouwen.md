@@ -1,5 +1,5 @@
 # Conventies
-
+Conventies zijn belangrijk om te integreren zodat iedereen een duidelijk beeld heeft van de verwachtingen en methodes binnen het project. Zo hoeft er niet nog meer tijd besteed worden aan het aanpassen van elkaars code en/of teksten. Wij hebben zowel code conventies als conventies voor het taalgebruik in de wiki toegepast, zodat alles in dezelfde stijl is geformuleerd.
 
 ## Code conventies
 Binnen deze sprint hebben wij weer gebruik gemaakt van code conventies. De conventies van de vorige sprints zijn weer gebruikt, maar er zijn ook conventies aan toegevoegd. 
