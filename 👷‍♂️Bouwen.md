@@ -1,3 +1,5 @@
+Tijdens de bouwfase wordt het feitelijke codeerwerk gedaan. Frontend ontwikkelaars vertalen het grafisch ontwerp en de wireframes naar code (HTML, CSS, JavaScript). Dit is wat gebruikers zullen zien en ervaren wanneer ze de website of app bezoeken.
+
 # Conventies
 Conventies zijn belangrijk om te integreren zodat iedereen een duidelijk beeld heeft van de verwachtingen en methodes binnen het project. Zo hoeft er niet nog meer tijd besteed worden aan het aanpassen van elkaars code en/of teksten. Wij hebben zowel code conventies als conventies voor het taalgebruik in de wiki toegepast, zodat alles in dezelfde stijl is geformuleerd.
 
