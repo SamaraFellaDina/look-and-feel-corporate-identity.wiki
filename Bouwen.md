@@ -47,8 +47,6 @@ onjuist
 
 5. Verder is het belangrijk dat alle id's en classes logische namen krijgen. Het zou dan betekenen dat je dus moet specificeren per onderdeel, zodat alles logisch onder elkaar kan staan.
 
-6. Gebruik geen tot zo min mogelijk hoofdletters!
-
 
 ## Conventies voor in de wiki
 - Gebruik altijd hoofdletters aan het begin van zinnen en gebruik ze voor titels. Dit geldt ook voor organisaties, zoals 'Funda'. Goed Nederlands taalgebruik is belangrijk, want het duidt professionalisme aan.
