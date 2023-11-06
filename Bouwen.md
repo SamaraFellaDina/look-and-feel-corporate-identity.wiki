@@ -1,3 +1,6 @@
+# Conventies
+
+
 ## Code conventies
 Binnen deze sprint hebben wij weer gebruik gemaakt van code conventies. De conventies van de vorige sprints zijn weer gebruikt, maar er zijn ook conventies aan toegevoegd. 
 
