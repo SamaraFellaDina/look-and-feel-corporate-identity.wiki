@@ -1,0 +1,1 @@
+We organiseerden een kampvuursessie waarbij wij als groepje met zijn vijven bij elkaar kwamen om verschillende onderwerpen te bespreken. Hoe gaan we te werk aan de hand van de opgegeven conventies bijvoorbeeld? Of wie doet wat?
