@@ -1,1 +1,1 @@
-_Gemaakt door: @Samarafelladina, @Saschavanvliet, @Naddybs, @rileyesther @Trep_
+_Gemaakt door: [@Samarafelladina](https://github.com/SamaraFellaDina), @Saschavanvliet, @Naddybs, @rileyesther @Trep_
