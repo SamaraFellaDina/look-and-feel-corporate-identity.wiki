@@ -16,5 +16,3 @@ Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. 
 * [👷‍♂️Bouwen](https://github.com/SamaraFellaDina/look-and-feel-corporate-identity/wiki/%F0%9F%91%B7%E2%80%8D%E2%99%82%EF%B8%8FBouwen)
 * [🎯integreren](https://github.com/SamaraFellaDina/look-and-feel-corporate-identity/wiki/%F0%9F%8E%AFintegreren)
 * [🧪Testen](https://github.com/SamaraFellaDina/look-and-feel-corporate-identity/wiki/%F0%9F%A7%AATesten)
-
-Iets met DLC uitleg. Maar waar?
