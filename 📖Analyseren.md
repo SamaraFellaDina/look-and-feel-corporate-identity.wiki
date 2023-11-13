@@ -104,9 +104,10 @@ likeButtons.forEach((button) => {
 
 
 
+# Interface inventory
 
+## Wat is een Interface inventory? 
 
-# Sprint review bespreken
 
 # Aanpak leertaak
 
