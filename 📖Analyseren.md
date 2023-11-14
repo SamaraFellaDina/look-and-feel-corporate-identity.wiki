@@ -1,6 +1,61 @@
 Dit omvat het begrijpen van de behoeften, eisen en doelstellingen van het project. Het gaat om het verzamelen van informatie, het identificeren van problemen en het vaststellen van wat er moet worden ontwikkeld. Dit kan worden gedaan door middel van marktonderzoek, klantgesprekken en het vaststellen van functionele en niet-functionele vereisten. 
 In de analysefase worden de behoeften van de gebruikers geïdentificeerd, inclusief hun voorkeuren, functionele vereisten en verwachtingen. Dit omvat ook onderzoek naar de doelgroep en de te bereiken doelstellingen van de website of applicatie. *
 
+# Interface inventory
+
+## Wat is een Interface inventory? 
+Met een Interface inventory kan je delen van de vormgeving vorm geven om een duidelijker inzicht te krijgen over de interface van de huisstijl en website. Zo ga je dus in delen de onderdelen maken die toepasselijk zijn voor de website. 
+
+## Miro bord
+Samen met mijn groepje heb ik alle huisstijl onderdelen verzameld om te kijken wat wij tot nu toe hebben, maar ook wan
+
+### Interface inventory template
+Hieronder zie je alle onderdelen die worden vernoemd die voldoen aan de interface inventory 
+
+- [Typography]()
+    - [Headings: headings, titels, subtitles, ...]()
+    - [Text elements: paragraphs, blockquotes, ...]()
+    - [Lists: bulleted, numbered, definition, ...]()
+- [Images]()
+    - [Logo's]()
+    - [Icons]()
+    - [Content images: different content images with borders, white space, ...]()
+    - [Image with captions]()
+- [Media]()
+    - [Video player]()
+    - [Audio player]()
+    - [Slideshow players]()
+- [Tables]()
+- [Buttons]()
+- [Forms]()
+    - [Text inputs: text, email, url, password, ...]()
+    - [Select menu's]()
+    - [Radio/Checkbox Inputs]()
+- [Navigation]()
+    - [Primary Navigation]()
+    - [Tabs]()
+    - [Breadcrumbs]()
+- [Components]()
+    - [Carousels]()
+    - [Accordions]()
+- [en meer]()
+
+#### Typografie
+
+##### Headings: headings, titels, subtitles, ...
+
+##### Text elements: paragraphs, blockquotes, ...
+
+##### Lists: bulleted, numbered, definition, ...
+
+
+# Aanpak leertaak
+
+Wat is nu de behoefte van Funda? Wat wordt er van ons verwacht? We gaan zoveel mogelijk informatie vergaren over hoe en wat.
+
+
+
+
 # feedback van vorige sprint
 
 Op 12 oktober 2023 hebben we onze sprint review gehouden bij het Funda hoofdkantoor. We kregen een warm welkom met gratis croissantjes, fruit en drinken. Dit is natuurlijk al een fijne start. Het kantoor was goed te bereiken, want deze lag dicht bij het Centraal Station. Het was een erg mooie werkomgeving (we kregen op het einde ook nog een uitgebreide rondleiding) en er waren zelfs leerlingen die geinspireerd raakten om wellicht in de toekomst aan de slag te gaan bij Funda. Toen wij allemaal ons plekje hadden gevonden was het tijd voor de sprint review. Tijdens een sprint review kan je goed laten zien wat jij hebt gemaakt, maar het is ook een fijn moment om feedback te krijgen op je werk. Zo weet je een beetje of je op de goede weg zit. Voor onze eerste sprint review hebben wij een presentatie gemaakt waarin wij ons proces hebben laten zien, de website hebben getoond en tevens hebben we uitgelegd hoe we de opdracht hebben geinterpreteerd aan de hand van de gekozen user-stories. Hiervoor hebben wij waardevolle feedback ontvangen en de belangrijke punten staan hieronder. 
@@ -104,54 +159,3 @@ likeButtons.forEach((button) => {
 
 ## Wat willen we met deze feedback doen voor deze sprint?
 
-# Interface inventory
-
-## Wat is een Interface inventory? 
-Met een Interface inventory kan je delen van de vormgeving vorm geven om een duidelijker inzicht te krijgen over de interface van de huisstijl en website. Zo ga je dus in delen de onderdelen maken die toepasselijk zijn voor de website. 
-
-## Miro bord
-Samen met mijn groepje heb ik alle huisstijl onderdelen verzameld om te kijken wat wij tot nu toe hebben, maar ook wan
-
-### Interface inventory template
-Hieronder zie je alle onderdelen die worden vernoemd die voldoen aan de interface inventory 
-
-- [Typography]()
-    - [Headings: headings, titels, subtitles, ...]()
-    - [Text elements: paragraphs, blockquotes, ...]()
-    - [Lists: bulleted, numbered, definition, ...]()
-- [Images]()
-    - [Logo's]()
-    - [Icons]()
-    - [Content images: different content images with borders, white space, ...]()
-    - [Image with captions]()
-- [Media]()
-    - [Video player]()
-    - [Audio player]()
-    - [Slideshow players]()
-- [Tables]()
-- [Buttons]()
-- [Forms]()
-    - [Text inputs: text, email, url, password, ...]()
-    - [Select menu's]()
-    - [Radio/Checkbox Inputs]()
-- [Navigation]()
-    - [Primary Navigation]()
-    - [Tabs]()
-    - [Breadcrumbs]()
-- [Components]()
-    - [Carousels]()
-    - [Accordions]()
-- [en meer]()
-
-#### Typografie
-
-##### Headings: headings, titels, subtitles, ...
-
-##### Text elements: paragraphs, blockquotes, ...
-
-##### Lists: bulleted, numbered, definition, ...
-
-
-# Aanpak leertaak
-
-Wat is nu de behoefte van Funda? Wat wordt er van ons verwacht? We gaan zoveel mogelijk informatie vergaren over hoe en wat.
