@@ -102,7 +102,7 @@ likeButtons.forEach((button) => {
 - Gebruik betere naamgeving voor de bestanden die worden gebruikt `01-funda-Orange.svg` -> `funda_logo.svg`
 - Voorkom namen met spaties, gebruik bijvoorbeeld de snake_case conventie om problemen te voorkomen `brabant huis.jpg` -> `assets/brabant_huis.jpg`
 
-
+## Wat willen we met deze feedback doen voor deze sprint?
 
 # Interface inventory
 
