@@ -1,59 +1,6 @@
 Dit omvat het begrijpen van de behoeften, eisen en doelstellingen van het project. Het gaat om het verzamelen van informatie, het identificeren van problemen en het vaststellen van wat er moet worden ontwikkeld. Dit kan worden gedaan door middel van marktonderzoek, klantgesprekken en het vaststellen van functionele en niet-functionele vereisten. 
 In de analysefase worden de behoeften van de gebruikers geïdentificeerd, inclusief hun voorkeuren, functionele vereisten en verwachtingen. Dit omvat ook onderzoek naar de doelgroep en de te bereiken doelstellingen van de website of applicatie. *
 
-# Interface inventory
-
-## Wat is een Interface inventory? 
-Met een Interface inventory kan je delen van de vormgeving vorm geven om een duidelijker inzicht te krijgen over de interface van de huisstijl en website. Zo ga je dus in delen de onderdelen maken die toepasselijk zijn voor de website. 
-
-## Miro bord
-Samen met mijn groepje heb ik alle huisstijl onderdelen verzameld om te kijken wat wij tot nu toe hebben, maar ook wan
-
-### Interface inventory template
-Hieronder zie je alle onderdelen die worden vernoemd die voldoen aan de interface inventory 
-
-- [Typography]()
-    - [Headings: headings, titels, subtitles, ...]()
-    - [Text elements: paragraphs, blockquotes, ...]()
-    - [Lists: bulleted, numbered, definition, ...]()
-- [Images]()
-    - [Logo's]()
-    - [Icons]()
-    - [Content images: different content images with borders, white space, ...]()
-    - [Image with captions]()
-- [Media]()
-    - [Video player]()
-    - [Audio player]()
-    - [Slideshow players]()
-- [Tables]()
-- [Buttons]()
-- [Forms]()
-    - [Text inputs: text, email, url, password, ...]()
-    - [Select menu's]()
-    - [Radio/Checkbox Inputs]()
-- [Navigation]()
-    - [Primary Navigation]()
-    - [Tabs]()
-    - [Breadcrumbs]()
-- [Components]()
-    - [Carousels]()
-    - [Accordions]()
-- [en meer]()
-
-#### Typography
-
-##### Headings: headings, titels, subtitles, ...
-
-##### Text elements: paragraphs, blockquotes, ...
-
-##### Lists: bulleted, numbered, definition, ...
-
-
-#### Images
-##### Logo's
-##### Icons
-##### Content images: different content images with borders, white space, ...
-##### Image with captions
 
 
 # Aanpak leertaak
