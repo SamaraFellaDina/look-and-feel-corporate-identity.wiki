@@ -40,13 +40,20 @@ Hieronder zie je alle onderdelen die worden vernoemd die voldoen aan de interfac
     - [Accordions]()
 - [en meer]()
 
-#### Typografie
+#### Typography
 
 ##### Headings: headings, titels, subtitles, ...
 
 ##### Text elements: paragraphs, blockquotes, ...
 
 ##### Lists: bulleted, numbered, definition, ...
+
+
+#### Images
+##### Logo's
+##### Icons
+##### Content images: different content images with borders, white space, ...
+##### Image with captions
 
 
 # Aanpak leertaak
