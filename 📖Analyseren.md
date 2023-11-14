@@ -107,6 +107,41 @@ likeButtons.forEach((button) => {
 # Interface inventory
 
 ## Wat is een Interface inventory? 
+Met een Interface inventory kan je delen van de vormgeving vorm geven om een duidelijker inzicht te krijgen over de interface van de huisstijl en website. Zo ga je dus in delen de onderdelen maken die toepasselijk zijn voor de website. 
+
+## Miro bord
+Samen met mijn groepje heb ik alle huisstijl onderdelen verzameld om te kijken wat wij tot nu toe hebben, maar ook wan
+
+### Interface inventory template
+Hieronder zie je alle onderdelen die worden vernoemd die voldoen aan de interface inventory 
+
+- Typography
+    - Headings: headings, titels, subtitles, ...
+    - Text elements: paragraphs, blockquotes, ...
+    - Lists: bulleted, numbered, definition, ...
+- Images
+    - Logo's
+    - Icons
+    - Content images: different content images with borders, white space, ...
+    - Image with captions
+- Media
+    - Video player
+    - Audio player
+    - Slideshow players
+- Tables 
+- Buttons
+- Forms
+    - Text inputs: text, email, url, password, ...
+    - Select menu's
+    - Radio/Checkbox Inputs
+- Navigation
+    - Primary Navigation
+    - Tabs
+    - Breadcrumbs
+- Components
+    - Carousels
+    - Accordions
+- en meer
 
 
 # Aanpak leertaak
