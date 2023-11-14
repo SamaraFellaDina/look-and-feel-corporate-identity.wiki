@@ -145,6 +145,12 @@ Hieronder zie je alle onderdelen die worden vernoemd die voldoen aan de interfac
 
 #### Typografie
 
+##### Headings: headings, titels, subtitles, ...
+
+##### Text elements: paragraphs, blockquotes, ...
+
+#####Lists: bulleted, numbered, definition, ...
+
 
 # Aanpak leertaak
 
