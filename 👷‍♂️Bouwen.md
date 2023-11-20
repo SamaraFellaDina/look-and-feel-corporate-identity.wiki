@@ -12,13 +12,13 @@ Binnen deze sprint hebben wij weer gebruik gemaakt van code conventies. De conve
 juist
     
 ```
-    <br/>
+    <h1/>
 ```
     
 onjuist
 
 ```    
-    <br />
+    <h1 />
 ```
 
 
