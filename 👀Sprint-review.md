@@ -7,8 +7,10 @@ Nog aanvullen *
 Kleine uitleg over feedback geschreven door willekeurig *
 
 
-#### Feedback opdrachtgever
-Algemeen geschreven stukje door iedereen *
+#### Feedback opdrachtgever - moet nog goed in een verhaal gezet worden
+- toegankelijkheid
+- goed dat het consistent is mbt logo en kleuren website. Hij gaat hier zelfs naar kijken voor de echte Funda website.
+- goed om te zien dat we een eigen interpretatie hebben mbt tot design en niet alleen kijken naar hoe het er op de echte website uitziet. Niet blijven hangen op een idee met wat er nou van je verwacht wordt.
 
 #### Feedback klasgenoten
 Algemeen geschreven stukje door iedereen *
@@ -19,6 +21,7 @@ Algemeen geschreven stukje door iedereen *
 ## Wat is onze persoonlijke ervaring van de sprint review? Wat haal je eruit voor jezelf (misschien feedback naar jezelf toe)?
 
 ### Sascha
+Ik heb de sprint review erg positief ervaren. Wij hebben nieuwe elementen en onderwerpen gepresenteerd waarna we eigenlijk de conformatie kregen van Lars dat we op het goede pad zaten. Ik heb onder andere veel ingebracht met betrekking tot het design, dus om te horen dat wat ik heb gemaakt een goede interpretatie is van het maken van de nieuwe site is erg fijn. Ik weet dan dat wat ik maak redelijk goed is en zodoende kan ik verder werken.
 ### Nadira
 ### Jasper
 ### Riley
