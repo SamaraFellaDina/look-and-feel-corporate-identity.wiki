@@ -8,7 +8,7 @@ Algemeen
 
 #### Feedback opdrachtgever - moet nog goed in een verhaal gezet worden
 - toegankelijkheid --> misschien testen op een daadwerkelijke gebruiker?
-- ook goed dat we ons houden aan de styleguide en dat we rekening houden met de toegankelijkheid.
+- ook goed dat we ons houden aan de styleguide en dat we rekening houden met de toegankelijkheid --> zorg ervoor dat je richting de 100% komt!!
 - goed dat het consistent is mbt logo en kleuren website. Hij gaat hier zelfs naar kijken voor de echte Funda website.
 - goed om te zien dat we een eigen interpretatie hebben mbt tot design en niet alleen kijken naar hoe het er op de echte website uitziet. Niet blijven hangen op een idee met wat er nou van je verwacht wordt.
 
