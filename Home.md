@@ -11,10 +11,10 @@ Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. 
 
 ### Definitions of Done:
 
- - de door jou gemaakte onderdelen onderbouwd en aantoonbaar voldoen aan de huisstijl van de opdrachtgever
- - je hebt gewerkt volgens de verschillende fases van de development-lifecycle
- - je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)
- - de website op Github staat en een live url heeft
+ - De door jou gemaakte onderdelen onderbouwd en aantoonbaar voldoen aan de huisstijl van de opdrachtgever
+ - Je hebt gewerkt volgens de verschillende fases van de development-lifecycle
+ - Je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)
+ - De website op Github staat en een live url heeft
 
 ### Navigeer door deze wiki heen. 
 * [📖Analyseren](https://github.com/SamaraFellaDina/look-and-feel-corporate-identity/wiki/%F0%9F%93%96Analyseren)
