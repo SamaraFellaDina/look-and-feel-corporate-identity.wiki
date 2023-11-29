@@ -1,11 +1,7 @@
 ## Wat is er besproken tijdens deze sprint review?
-Net zoals sprint 2 en 3 is er een sprint review opgezet om even een momentje van reflectie te krijgen. Wij als studenten zijn natuurlijk nog geen professials op het gebied van frontend en design. Alle feedback die we krijgen kunnen wij weer integreren in onze website of het biedt een reflectie op onszelf. 
-
-Nog aanvullen *
+Net zoals sprint 2 en 3 is er een sprint review opgezet om even een momentje van reflectie te krijgen. Wij als studenten zijn natuurlijk nog geen professials op het gebied van frontend en design. Alle feedback die we krijgen kunnen wij weer integreren in onze website of het biedt als een reflectie op onszelf as beginnende frontenders. Tijdens deze sprint review zijn er verschillende onderwerpen aan bod gekomen. Zo stond toegankelijkheid en het testen van je website hoog op het lijstje. 
 
 ### Feedback
-Algemeen
-
 #### Feedback opdrachtgever - moet nog goed in een verhaal gezet worden
 - toegankelijkheid --> misschien testen op een daadwerkelijke gebruiker?
 - ook goed dat we ons houden aan de styleguide en dat we rekening houden met de toegankelijkheid --> zorg ervoor dat je richting de 100% komt!!
