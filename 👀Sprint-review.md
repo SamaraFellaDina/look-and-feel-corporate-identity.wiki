@@ -11,6 +11,11 @@ Algemeen
 - ook goed dat we ons houden aan de styleguide en dat we rekening houden met de toegankelijkheid --> zorg ervoor dat je richting de 100% komt!!
 - goed dat het consistent is mbt logo en kleuren website. Hij gaat hier zelfs naar kijken voor de echte Funda website.
 - goed om te zien dat we een eigen interpretatie hebben mbt tot design en niet alleen kijken naar hoe het er op de echte website uitziet. Niet blijven hangen op een idee met wat er nou van je verwacht wordt.
+- goed dat we de feedback van de vorige keer hebben gewerkt
+- hoe snel laadt je website? Onderzoek dit. Inspecteren --> performance tab (prestaties). Kijk op Google of YouTube. 
+- houd de code zo kort mogelijk om het testen ook makkelijker te maken. Gebruik clean code, ook met dry bijvoorbeeld en maak je code gestructureerd.
+
+We kregen ook een vraag, namelijk: 'waarom zijn jullie begonnen met het schrijven van een volledig nieuwe code?' en wij gaven als antwoord dat we vanuit de opleiding aangespoord worden om steeds opnieuw te beginnen met coderen.
 
 #### Feedback klasgenoten
 Wij kregen de volgende vraag van een klasgenoot, namelijk: 'is er een stukje code waar je het meest trots op bent?' Dit is een erg interessante vraag, omdat je echt positief gaat nadenken over je code. In plaats van dat je misschien in een negatieve spiraal beland waarin je in gaat op de dingen die niet goed gaan. Wanneer je trots bent op iets wat je gemaakt hebt en je reflecteert hierop inspireer je jezelf misschien om weer verder te gaan op een positieve manier. Hieronder zal per persoon beschreven staan wat iedereen goed vond aan zijn of haar geschreven code.
