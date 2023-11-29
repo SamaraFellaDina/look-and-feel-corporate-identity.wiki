@@ -9,7 +9,7 @@ Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. 
 
 ***
 
-Deze opdracht is done als:
+### Definitions of Done
 
  - de door jou gemaakte onderdelen onderbouwd en aantoonbaar voldoen aan de huisstijl van de opdrachtgever
  - je hebt gewerkt volgens de verschillende fases van de development-lifecycle
