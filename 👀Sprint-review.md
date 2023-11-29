@@ -11,6 +11,8 @@ Net zoals sprint 2 en 3 is er een sprint review opgezet om even een momentje van
 - hoe snel laadt je website? Onderzoek dit. Inspecteren --> performance tab (prestaties). Kijk op Google of YouTube. 
 - houd de code zo kort mogelijk om het testen ook makkelijker te maken. Gebruik clean code, ook met dry bijvoorbeeld en maak je code gestructureerd.
 
+Algemene feedback?
+
 We kregen ook een vraag, namelijk: 'waarom zijn jullie begonnen met het schrijven van een volledig nieuwe code?' en wij gaven als antwoord dat we vanuit de opleiding aangespoord worden om steeds opnieuw te beginnen met coderen.
 
 #### Feedback klasgenoten
