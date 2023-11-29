@@ -4,16 +4,7 @@ Net zoals sprint 2 en 3 is er een sprint review opgezet om even een momentje van
 Nog aanvullen *
 
 ### Feedback
-Wij kregen de volgende vraag van een klasgenoot, namelijk: 'is er een stukje code waar je het meest trots op bent?' Dit is een erg interessante vraag, omdat je echt positief gaat nadenken over je code. In plaats van dat je misschien in een negatieve spiraal beland waarin je in gaat op de dingen die niet goed gaan. Wanneer je trots bent op iets wat je gemaakt hebt en je reflecteert hierop inspireer je jezelf misschien om weer verder te gaan op een positieve manier. Hieronder zal per persoon beschreven staan wat iedereen goed vond aan zijn of haar geschreven code.
-
-### Sascha
-### Nadira
-### Jasper
-### Riley
-### Sammy
-
-- misschien nog vragen of iemand issues kan geven??
-
+Algemeen
 
 #### Feedback opdrachtgever - moet nog goed in een verhaal gezet worden
 - toegankelijkheid --> misschien testen op een daadwerkelijke gebruiker?
@@ -22,8 +13,17 @@ Wij kregen de volgende vraag van een klasgenoot, namelijk: 'is er een stukje cod
 - goed om te zien dat we een eigen interpretatie hebben mbt tot design en niet alleen kijken naar hoe het er op de echte website uitziet. Niet blijven hangen op een idee met wat er nou van je verwacht wordt.
 
 #### Feedback klasgenoten
-Algemeen geschreven stukje door iedereen *
+Wij kregen de volgende vraag van een klasgenoot, namelijk: 'is er een stukje code waar je het meest trots op bent?' Dit is een erg interessante vraag, omdat je echt positief gaat nadenken over je code. In plaats van dat je misschien in een negatieve spiraal beland waarin je in gaat op de dingen die niet goed gaan. Wanneer je trots bent op iets wat je gemaakt hebt en je reflecteert hierop inspireer je jezelf misschien om weer verder te gaan op een positieve manier. Hieronder zal per persoon beschreven staan wat iedereen goed vond aan zijn of haar geschreven code.
 
+### Sascha
+### Nadira
+### Jasper
+### Riley
+### Sammy
+
+
+- misschien nog vragen of iemand issues kan geven??
+ 
 ***
 
 
