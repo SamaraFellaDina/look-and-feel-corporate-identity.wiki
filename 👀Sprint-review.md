@@ -73,4 +73,4 @@ Ik ben blij met hoe de sprint review is verlopen. Ik had voor de gemakkelijkheid
   * Zet het in je project board en geef ze een duidelijk label 
   * Wanneer nodig, omschrijf ze in je wiki 
 * Maak je eigen idee van de user stories, je hoeft niet te blijven hangen in de huidige interface.
-* 
+* Verdiep meer in clean code en pas de dry methode goed toe
