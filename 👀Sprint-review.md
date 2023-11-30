@@ -63,4 +63,14 @@ Ik heb de sprint review erg positief ervaren. Wij hebben nieuwe elementen en ond
 ### Jasper
 ### Riley
 ### Sammy
-Ik ben blij met hoe de sprint review is verlopen. Ik had voor de gemakkelijkheid ook een miro bord gemaakt, zodat je al het werk kan zien wat we hebben gemaakt. Het is wel belangrijk bij de volgende sprint misschien meer feedback van buitenaf komt en er naar een gebruiker word gekeken die het kan hebben over de flow van de site. Daarnaast vind ik het goed als de issues van de vorige sprints word geanalyseerd
+Ik ben blij met hoe de sprint review is verlopen. Ik had voor de gemakkelijkheid ook een miro bord gemaakt, zodat je al het werk kan zien wat we hebben gemaakt. Het is wel belangrijk bij de volgende sprint misschien meer feedback van buitenaf komt en er naar een gebruiker word gekeken die het kan hebben over de flow van de site. Daarnaast vind ik het goed als de issues van de vorige sprints word geanalyseerd. 
+#### Wat neem je mee voor de volgende sprint
+* Meer feedback vragen van de omgeving
+  * Wat vind jij van de interface?
+  * Vind je dat de website egaal eruitziet?
+  * En natuurlijk om issues vragen, om zo een clean code te krijgen
+* Neem alle feedback mee van alle sprints en kijk of deze van toepassing zijn voor je huidige code
+  * Zet het in je project board en geef ze een duidelijk label 
+  * Wanneer nodig, omschrijf ze in je wiki 
+* Maak je eigen idee van de user stories, je hoeft niet te blijven hangen in de huidige interface.
+* 
