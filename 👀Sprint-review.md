@@ -63,3 +63,4 @@ Ik heb de sprint review erg positief ervaren. Wij hebben nieuwe elementen en ond
 ### Jasper
 ### Riley
 ### Sammy
+Ik ben blij met hoe de sprint review is verlopen. Ik had voor de gemakkelijkheid ook een miro bord gemaakt, zodat je al het werk kan zien wat we hebben gemaakt. Het is wel belangrijk bij de volgende sprint misschien meer feedback van buitenaf komt en er naar een gebruiker word gekeken die het kan hebben over de flow van de site. Daarnaast vind ik het goed als de issues van de vorige sprints word geanalyseerd
