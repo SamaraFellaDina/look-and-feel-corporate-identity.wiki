@@ -23,6 +23,31 @@ Wij kregen de volgende vraag van een klasgenoot, namelijk: 'is er een stukje cod
 ### Jasper
 ### Riley
 ### Sammy
+Wat een leuke vraag eigenlijk, zo heb ik er nog niet naar gekeken. Ik heb tijdens maken van deze site aan de header en de footer gewerkt en gekeken hoe ik deze op een goede manier toepas. Ikzelf vind het heel vet dat ik de header heb kunnen maken. Ik wil eigenlijk in de volgende sprint proberen een hamburger menu te maken door middel van Javascript. Hiervoor heb ik eigenlijk geen ervaring, maar ik sta er voor open om er meer van te leren. Ik vond het vooral lastig om de hyperlinks goed te plaatsen, maar na wat traantjes en moeite is dat eindelijk gelukt.
+
+```css
+.nav-list-right,
+.nav-list-left {
+  margin-block-start: 0;
+  margin-block-end: 0;
+  padding-inline-start: 2em;
+  gap: 1.3em;
+}
+
+.hamburger,
+.nav-list-right,
+.nav-list-left {
+  height: auto;
+  width: auto;
+  background: none;
+  color: var(--primairy-color-2);
+
+  text-align: center;
+  cursor: pointer;
+  font-size: 0.8em;
+  display: flex;
+  justify-content: center;
+```
 
 
 - misschien nog vragen of iemand issues kan geven??
