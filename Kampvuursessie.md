@@ -76,4 +76,25 @@ We organiseerden een kampvuursessie waarbij wij als groepje met zijn vijven bij 
 * De moeite doen om een middenweg te vinden bij bepaalde obstakels
 
 
+## Wat wil jij de opdrachtgever laten zien?
+### Sammy
+* Een nieuwe site bouwen met daarnaast ook verwerkte feedback
+  * Denk aan dingen toegankelijk te maken door middel van alt teksten in te voeren
+* Verder te verdiepen in de User stories.
+  * Het verder verdiepen in het collaboratieve gedeelte waarbij je wellicht ook huizen deelt
+* Eventueel meer onderzoek doen naar de bijbehorende functies die de user stories compleet maken
+  * Er kan tijdens dit proces bijvoorbeeld gebrainstormd worden of moodboard/woordwebs maken
+
+
+### Riley
+### Sascha
+* Ik wil graag een nieuwe site bouwen en ik wil deze presenteren aan de opdrachtgever. Hierbij houden we de gegeven issues in acht bij het maken van de nieuwe site.
+
+### Jasper
+
+### Nadira
+* Een nieuwe website bouwen en daarbij rekening houden met de toegankelijkheid en issues die wij hebben gekregen.
+* Progressie 
+
+
 
