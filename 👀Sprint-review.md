@@ -84,7 +84,32 @@ css
 Ik heb de sprint review erg positief ervaren. Wij hebben nieuwe elementen en onderwerpen gepresenteerd waarna we eigenlijk de conformatie kregen van Lars dat we op het goede pad zaten. Ik heb onder andere veel ingebracht met betrekking tot het design, dus om te horen dat wat ik heb gemaakt een goede interpretatie is van het maken van de nieuwe site is erg fijn. Ik weet dan dat wat ik maak redelijk goed is en zodoende kan ik verder werken.
 ### Nadira
 ### Jasper
+
+Tijdens onze recente sprint review hebben we de resultaten van de laatste drie iteraties van zowel de website als onze living styleguide gepresenteerd.
+
+## Feedbacksamenvatting:
+
+1. **Kleurcontrast en Design:**
+   - Positieve reacties op de keuze voor een afwijkend kleurenschema (Bruin Blauw) in plaats van het standaard oranje-wit.
+   - Het gebruik van blauw in het logo bleek niet consistent over de hele website. Dit is geconstateerd door Riley en mijzelf. We hebben opgemerkt dat andere blauwtinten op de website niet overeenkomen. Hierover zal contact worden opgenomen met de opdrachtgevers om te bepalen of dit een bewuste keuze is.
+
+2. **Coherentie met Funda en Afwerking:**
+   - De living styleguide bevat inhoudelijk vergelijkbare informatie als die van Funda.
+   - Echter, er is feedback gegeven dat het design van de living styleguide nog iets meer aandacht kan krijgen voor een betere afwerking.
+
+In het algemeen ben ik positief ontvangen tijdens deze sprint review en ik blijf werken aan verbeteringen. Feedback wordt gewaardeerd en geïntegreerd om ons project naar een hoger niveau te tillen. 
+
+Ik vond de samenwerking over het algemeen zeer goed verlopen, er moest meer communicatie zijn op bepaalde vlakken, maar qua werk tempo en niveau ben ik zeer tevreden. We luisteren naar elkaar, we zijn niet bang om een mening te delen en ten slotte, wij streven altijd naar het beste.
+
+
 ### Riley
+
+We ontvingen positieve feedback, waarbij opviel dat de keuze voor het Bruin Blauw kleurcontrast in plaats van het standaard oranje wit goed ontvangen is. Het is prettig te constateren dat we voor een ander design zijn gegaan. 
+
+Desondanks kwamen ik en Jasper tot de ontdekking dat het blauw in het logo niet consistent wordt toegepast op de rest van de website. Er lijkt een verschil te zijn in de gebruikte blauwtinten. 
+
+We zullen dit nog met onze opdrachtgevers bespreken om te verifiëren of mijn observatie klopt. Hoewel de informatie in de living styleguide overeenkomt met die van funda, valt er nog te overwegen of het design nog verder verfijnd kan worden.
+
 ### Sammy
 Ik ben blij met hoe de sprint review is verlopen. Ik had voor de gemakkelijkheid ook een miro bord gemaakt, zodat je al het werk kan zien wat we hebben gemaakt. Het is wel belangrijk bij de volgende sprint misschien meer feedback van buitenaf komt en er naar een gebruiker word gekeken die het kan hebben over de flow van de site. Daarnaast vind ik het goed als de issues van de vorige sprints word geanalyseerd. 
 #### Wat neem je mee voor de volgende sprint
