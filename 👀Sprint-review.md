@@ -2,7 +2,12 @@
 Net zoals sprint 2 en 3 is er een sprint review opgezet om even een momentje van reflectie te krijgen. Wij als studenten zijn natuurlijk nog geen professials op het gebied van frontend en design. Alle feedback die we krijgen kunnen wij weer integreren in onze website of het biedt als een reflectie op onszelf as beginnende frontenders. Tijdens deze sprint review zijn er verschillende onderwerpen aan bod gekomen. Zo stond toegankelijkheid en het testen van je website hoog op het lijstje. 
 
 ### Feedback
-#### Feedback opdrachtgever - moet nog goed in een verhaal gezet worden
+#### Feedback opdrachtgever 
+
+**Toegankelijkheid**:
+We hebben een aantal positieve feedbackpunten teruggekregen van Lars vanuit onze opdrachtgever Funda. Zo vond hij het erg goed dat we veel de focus hadden gelegd op toegankelijkheid. Zo hadden we bijvoorbeeld nagedacht over hoe het kleurcontrast verbeterd kon worden in een nieuwe site. Wij waren er namelijk aan de hand van de toegankelijksheidstesten van de client website achter gekomen dat de kleuren binnen de site niet volledig toegankelijk waren. Zo had oranje bijvoorbeeld niet een goed contrast met wit en daarom hebben we deze kleur aangepast naar een secundaire kleur binnen het kleurpallet van de Funda living styleguide. Tijdens het presenteren kwamen we ineens op het onderwerp 'ouderen' en hoe bepaalde functies voor hen niet zo duidelijk zouden kunnen zijn. Zodoende hebben wij vanuit onszelf aangegeven dat het wellicht een goed idee is om een meer simplistisch design te bedenken, waarbij allerlei verschillende soorten mensen (denk hierbij bijvoorbeeld aan laaggeletterden, ouderen, zwakbegaafden, etc) kunnen navigeren op je website. Een manier om te testen of je website begaanbaar is, zou het wellicht een idee zijn om in je omgeving mensen je site te laten gebruiken (kwalitatief onderzoek). Doordat je het laat testen door echte mensen buiten het project vind je misschien bepaalde problemen die je zelf niet had herkend. Een goede afsluiter voor het kopje toegankelijkheid is dat Lars benadrukte dat je bij toegankelijk eigenlijk zo veel mogelijk naar de 100% wil gaan.  
+
+Je zou kunnen zeggen dat dit het hoofdthema was van de sprint review. 
 - toegankelijkheid --> misschien testen op een daadwerkelijke gebruiker?
 - ook goed dat we ons houden aan de styleguide en dat we rekening houden met de toegankelijkheid --> zorg ervoor dat je richting de 100% komt!!
 - goed dat het consistent is mbt logo en kleuren website. Hij gaat hier zelfs naar kijken voor de echte Funda website.
@@ -12,8 +17,7 @@ Net zoals sprint 2 en 3 is er een sprint review opgezet om even een momentje van
 - houd de code zo kort mogelijk om het testen ook makkelijker te maken. Gebruik clean code, ook met dry bijvoorbeeld en maak je code gestructureerd.
 
 ##### Algemene feedback?
-
-We kregen ook een vraag, namelijk: 'waarom zijn jullie begonnen met het schrijven van een volledig nieuwe code?' en wij gaven als antwoord dat we vanuit de opleiding aangespoord worden om steeds opnieuw te beginnen met coderen.
+Ee algemeen puntje vanuit Lars was dat hij het goed vond dat we de feedback van de vorige sprints hadden verwerkt in onze site. Ook vond hij het sterk van ons dat wij ons wilden differentieren van de daadwerkelijke Funda site. Het is goed om een creatief idee in te brengen, om nieuwe inzichten op te doen. Hij kreeg verder ook zelfs een klein kritiekpuntje van ons, namelijk dat een bepaalde logo van Funda niet de goede huisstijlkleuren bevat. Hier zal Lars naar gaan kijken voor de daadwerkelijke Funda site. Wij zijn er benieuwd naar hoe dit zal verlopen. Lars had tevens nog een vraag, namelijk: 'waarom zijn jullie begonnen met het schrijven van een volledig nieuwe code?' en wij gaven als antwoord dat we vanuit de opleiding aangespoord worden om steeds opnieuw te beginnen met coderen. Je leert namelijk steeds nieuwe dingen en inzichten en deze kun je dan implementeren in nieuwe, schone code.
 
 #### Feedback klasgenoten
 Wij kregen de volgende vraag van een klasgenoot, namelijk: 'is er een stukje code waar je het meest trots op bent?' Dit is een erg interessante vraag, omdat je echt positief gaat nadenken over je code. In plaats van dat je misschien in een negatieve spiraal beland waarin je in gaat op de dingen die niet goed gaan. Wanneer je trots bent op iets wat je gemaakt hebt en je reflecteert hierop inspireer je jezelf misschien om weer verder te gaan op een positieve manier. Hieronder zal per persoon beschreven staan wat iedereen goed vond aan zijn of haar geschreven code.
