@@ -43,6 +43,36 @@ Ik ben het meest trots op de code die ik gemaakt heb om een grid te maken. Uitei
 ```
 ### Nadira
 ### Jasper
+
+Ik heb dus mijn eigen iteratie van de website gemaakt om een mockup te krijgen van mijn visie. Voor de styling en spacing.
+
+Waar ik daarin het meest trots ben is de content section code, puur en alleen omdat ik het gebruik van custom properties dusdanig nu kan toepassen dat het genormaliseerd voor me is.
+
+<details>
+<summary>Code Snippet</summary>
+
+```css
+
+:root {
+  --primary-color: #f7a100;
+  --text-color: #ffffff;
+  --background-color: #ffffff;
+}
+
+.content-section {
+  margin-top: 2em;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  padding: 50px 0;
+  background-color: var(--color);
+  color: var(--text-color);
+}
+```
+</details>
+
 ### Riley
 ### Sammy
 Wat een leuke vraag eigenlijk, zo heb ik er nog niet naar gekeken. Ik heb tijdens maken van deze site aan de header en de footer gewerkt en gekeken hoe ik deze op een goede manier toepas. Ikzelf vind het heel vet dat ik de header heb kunnen maken. Ik wil eigenlijk in de volgende sprint proberen een hamburger menu te maken door middel van Javascript. Hiervoor heb ik eigenlijk geen ervaring, maar ik sta er voor open om er meer van te leren. Ik vond het vooral lastig om de hyperlinks goed te plaatsen, maar na wat traantjes en moeite is dat eindelijk gelukt.
