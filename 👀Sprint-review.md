@@ -48,7 +48,7 @@ Ik ben het meest trots op de code die ik gemaakt heb om een grid te maken. Uitei
     footer{
         grid-area: footer;
     }
-
+```
 ### Nadira
 ### Jasper
 ### Riley
