@@ -23,13 +23,39 @@ Ee algemeen puntje vanuit Lars was dat hij het goed vond dat we de feedback van 
 Wij kregen de volgende vraag van een klasgenoot, namelijk: 'is er een stukje code waar je het meest trots op bent?' Dit is een erg interessante vraag, omdat je echt positief gaat nadenken over je code. In plaats van dat je misschien in een negatieve spiraal beland waarin je in gaat op de dingen die niet goed gaan. Wanneer je trots bent op iets wat je gemaakt hebt en je reflecteert hierop inspireer je jezelf misschien om weer verder te gaan op een positieve manier. Hieronder zal per persoon beschreven staan wat iedereen goed vond aan zijn of haar geschreven code.
 
 ### Sascha
+Ik ben het meest trots op de code die ik gemaakt heb om een grid te maken. Uiteindelijk hebben we alles samengevoegd, maar deze code had ik wel gecommit. Ik vind een grid maken erg lastig en toen het lukte was ik erg tevreden.
+```
+  display: grid; 
+    grid-gap: .5rem;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: 
+    "header header"
+    "aside main"
+    "footer footer";
+    }
+
+    aside{
+        grid-area: aside; 
+        background-color: black;
+    }
+    header{
+        grid-area: header;
+    }
+    main{
+        grid-area: main;
+    }
+    footer{
+        grid-area: footer;
+    }
+
 ### Nadira
 ### Jasper
 ### Riley
 ### Sammy
 Wat een leuke vraag eigenlijk, zo heb ik er nog niet naar gekeken. Ik heb tijdens maken van deze site aan de header en de footer gewerkt en gekeken hoe ik deze op een goede manier toepas. Ikzelf vind het heel vet dat ik de header heb kunnen maken. Ik wil eigenlijk in de volgende sprint proberen een hamburger menu te maken door middel van Javascript. Hiervoor heb ik eigenlijk geen ervaring, maar ik sta er voor open om er meer van te leren. Ik vond het vooral lastig om de hyperlinks goed te plaatsen, maar na wat traantjes en moeite is dat eindelijk gelukt.
 
-```css
+css
 .nav-list-right,
 .nav-list-left {
   margin-block-start: 0;
@@ -37,6 +63,7 @@ Wat een leuke vraag eigenlijk, zo heb ik er nog niet naar gekeken. Ik heb tijden
   padding-inline-start: 2em;
   gap: 1.3em;
 }
+```
 
 .hamburger,
 .nav-list-right,
