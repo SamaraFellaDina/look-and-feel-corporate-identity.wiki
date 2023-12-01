@@ -74,6 +74,22 @@ Waar ik daarin het meest trots ben is de content section code, puur en alleen om
 </details>
 
 ### Riley
+Ik heb mijn eigen versie van de client website gemaakt , waarbij ik mijn eigen beeld even tot leven kon brengen. Hiervoor heb ik mezelf ook een uitdaging gegeven namelijk met javascript beginnen te werken. Hoewel ik nu al merk dat ik nog veel te leren heb ben ik wel trots op wat ik heb kunnen maken met de kennis die ik heb. Ik heb namelijk mijn eigen ''voeg toe'' en ''deel'' knop kunnen maken, wat ook een grote vraag was van onze opdrachtgever. Hier laat ik de code zien van de "voeg toe" knop:
+
+```java.script
+
+function addFolder() {
+    var folderName = prompt("Enter folder name:");
+    if (folderName) {
+        var foldersContainer = document.getElementById('folders');
+        var newFolder = document.createElement('div');
+        newFolder.className = 'folder';
+        newFolder.textContent = folderName;
+        foldersContainer.appendChild(newFolder);
+    }
+```
+
+
 ### Sammy
 Wat een leuke vraag eigenlijk, zo heb ik er nog niet naar gekeken. Ik heb tijdens maken van deze site aan de header en de footer gewerkt en gekeken hoe ik deze op een goede manier toepas. Ikzelf vind het heel vet dat ik de header heb kunnen maken. Ik wil eigenlijk in de volgende sprint proberen een hamburger menu te maken door middel van Javascript. Hiervoor heb ik eigenlijk geen ervaring, maar ik sta er voor open om er meer van te leren. Ik vond het vooral lastig om de hyperlinks goed te plaatsen, maar na wat traantjes en moeite is dat eindelijk gelukt.
 
