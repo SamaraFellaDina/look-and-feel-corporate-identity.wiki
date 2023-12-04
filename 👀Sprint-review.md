@@ -132,7 +132,7 @@ Ik heb de sprint review erg positief ervaren. Wij hebben nieuwe elementen en ond
 
 Tijdens onze recente sprint review hebben we de resultaten van de laatste drie iteraties van zowel de website als onze living styleguide gepresenteerd.
 
-### Feedbacksamenvatting:
+##### Feedbacksamenvatting:
 
 1. **Kleurcontrast en Design:**
    - Positieve reacties op de keuze voor een afwijkend kleurenschema (Bruin Blauw) in plaats van het standaard oranje-wit.
@@ -147,7 +147,7 @@ In het algemeen ben ik positief ontvangen tijdens deze sprint review en ik blijf
 Ik vond de samenwerking over het algemeen zeer goed verlopen, er moest meer communicatie zijn op bepaalde vlakken, maar qua werk tempo en niveau ben ik zeer tevreden. We luisteren naar elkaar, we zijn niet bang om een mening te delen en ten slotte, wij streven altijd naar het beste.
 
 
-### Riley
+#### Riley
 
 We ontvingen positieve feedback, waarbij opviel dat de keuze voor het Bruin Blauw kleurcontrast in plaats van het standaard oranje wit goed ontvangen is. Het is prettig te constateren dat we voor een ander design zijn gegaan. 
 
@@ -157,7 +157,8 @@ We zullen dit nog met onze opdrachtgevers bespreken om te verifiëren of mijn ob
 
 #### Sammy
 Ik ben blij met hoe de sprint review is verlopen. Ik had voor de gemakkelijkheid ook een miro bord gemaakt, zodat je al het werk kan zien wat we hebben gemaakt. Het is wel belangrijk bij de volgende sprint misschien meer feedback van buitenaf komt en er naar een gebruiker word gekeken die het kan hebben over de flow van de site. Daarnaast vind ik het goed als de issues van de vorige sprints word geanalyseerd. 
-**Wat neem je mee voor de volgende sprint**
+
+##### Wat neem je mee voor de volgende sprint
 * Meer feedback vragen van de omgeving
   * Wat vind jij van de interface?
   * Vind je dat de website egaal eruitziet?
